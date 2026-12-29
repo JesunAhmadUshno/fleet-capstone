@@ -18,7 +18,7 @@ modes: docs/deep-assembly-2026-12-29.md.
 **Field.** Systems and infrastructure, reliability. **Job family.**
 Infrastructure and platform engineering (integration).
 
-**Verdict.** December compressed Deep: the assembly proof is built,
+**Verdict.** Deep assembly done at compressed scope. The assembly proof is built,
 tested, and benchmarked in docs/deep-assembly-2026-12-29.md, and CI
 re-runs it from the committed snapshot. Not pre-registered, and the
 running chain has never run live, so no live demo is claimed. The
@@ -51,14 +51,13 @@ a system is deployed or that two systems talk to each other.
 ## Lifecycle
 
 - Question: DONE 2026-11-04
-- Proposal: OPEN (draft, not locked)
+- Proposal: OPEN
 - Baseline: DONE 2026-11-07
-- Build: DONE 2026-11-06 (records chain, v0.5)
-- Deep assembly: DONE 2026-12-29 (compressed scope, records and release chain)
-- Evaluate: DONE 2026-12-29 (measured table in docs/deep-assembly-2026-12-29.md)
-- Report: DONE (REPORT.md baseline, deep assembly doc)
-- Review: OPEN (live chain drill is a 2027 item)
-- Release: v1.0 follows this assembly merge if CI and CodeQL pass
+- Build: DONE 2026-11-06
+- Evaluate: DONE 2026-12-29
+- Report: DONE 2026-12-29
+- Review: OPEN
+- Release: DONE 2026-12-29
 
 ## Layout
 

@@ -5,6 +5,8 @@ Versions follow Semantic Versioning.
 
 ## [Unreleased]
 
+## [1.0] - 2026-12-29
+
 ### Added
 - 2026-12-29: Deep assembly (December compressed scope): live GitHub
   snapshot of all 29 batch repos, assembly checker with unit tests,
