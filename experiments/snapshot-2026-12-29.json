@@ -1,0 +1,267 @@
+{
+  "collected": "2026-12-29",
+  "projects": [
+    {
+      "forks": 0,
+      "id": "P01",
+      "latest_release": "v1.1.0",
+      "latest_release_published_at": "2026-11-18T02:49:14Z",
+      "release_count": 4,
+      "repo": "llm-from-scratch",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P02",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-04T21:02:03Z",
+      "release_count": 3,
+      "repo": "tokenizer-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P03",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-05T12:49:51Z",
+      "release_count": 3,
+      "repo": "vllm-serving-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P04",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-05T12:42:52Z",
+      "release_count": 3,
+      "repo": "cuda-kernels-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P05",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-04T22:25:22Z",
+      "release_count": 3,
+      "repo": "rag-foundation",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P06",
+      "latest_release": "v1.1.0",
+      "latest_release_published_at": "2026-11-18T02:49:05Z",
+      "release_count": 6,
+      "repo": "rag-eval-harness",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P07",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-05T12:32:33Z",
+      "release_count": 3,
+      "repo": "agent-from-scratch",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P08",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-05T18:35:56Z",
+      "release_count": 3,
+      "repo": "orchestrator-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P09",
+      "latest_release": "v1.1",
+      "latest_release_published_at": "2026-11-15T16:48:28Z",
+      "release_count": 4,
+      "repo": "mcp-toolkit",
+      "stars": 0
+    },
+    {
+      "forks": 1,
+      "id": "P10",
+      "latest_release": "v1.1.0",
+      "latest_release_published_at": "2026-11-18T02:49:13Z",
+      "release_count": 4,
+      "repo": "finetune-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P11",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-05T23:09:48Z",
+      "release_count": 3,
+      "repo": "quantization-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P12",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-05T17:00:52Z",
+      "release_count": 3,
+      "repo": "llm-observability",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P13",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-05T17:01:46Z",
+      "release_count": 3,
+      "repo": "guardrails-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P14",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-05T00:18:31Z",
+      "release_count": 3,
+      "repo": "structured-outputs-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P15",
+      "latest_release": "v1.1.0",
+      "latest_release_published_at": "2026-11-18T02:49:11Z",
+      "release_count": 4,
+      "repo": "local-first-ai",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P16",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-05T23:06:49Z",
+      "release_count": 3,
+      "repo": "document-intelligence",
+      "stars": 0
+    },
+    {
+      "forks": 1,
+      "id": "P17",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-05T17:04:25Z",
+      "release_count": 3,
+      "repo": "signal-ml-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P18",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-06T01:13:46Z",
+      "release_count": 3,
+      "repo": "voice-agent-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P19",
+      "latest_release": "v1.1.0",
+      "latest_release_published_at": "2026-11-18T01:41:12Z",
+      "release_count": 4,
+      "repo": "distributed-training-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P20",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-06T01:40:51Z",
+      "release_count": 3,
+      "repo": "ml-platform-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P21",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-06T01:44:17Z",
+      "release_count": 3,
+      "repo": "systems-languages-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P22",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-06T02:38:54Z",
+      "release_count": 3,
+      "repo": "multimodal-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P23",
+      "latest_release": "v0.1",
+      "latest_release_published_at": "2026-11-04T17:50:07Z",
+      "release_count": 1,
+      "repo": "server-and-networking-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P24",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-05T20:35:35Z",
+      "release_count": 3,
+      "repo": "cyber-range-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P25",
+      "latest_release": "v0.5",
+      "latest_release_published_at": "2026-11-06T05:33:24Z",
+      "release_count": 2,
+      "repo": "fleet-capstone",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P26",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-06T03:09:54Z",
+      "release_count": 3,
+      "repo": "rl-environments-and-verifiers",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P27",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-05T20:38:22Z",
+      "release_count": 3,
+      "repo": "agent-evals-and-harness",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P28",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-06T03:07:16Z",
+      "release_count": 3,
+      "repo": "post-training-data-lab",
+      "stars": 0
+    },
+    {
+      "forks": 0,
+      "id": "P29",
+      "latest_release": "v1.0",
+      "latest_release_published_at": "2026-11-06T04:06:07Z",
+      "release_count": 3,
+      "repo": "agent-memory-lab",
+      "stars": 0
+    }
+  ],
+  "source": "gh api graphql"
+}

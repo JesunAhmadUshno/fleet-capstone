@@ -5,6 +5,16 @@ Versions follow Semantic Versioning.
 
 ## [Unreleased]
 
+### Added
+- 2026-12-29: Deep assembly (December compressed scope): live GitHub
+  snapshot of all 29 batch repos, assembly checker with unit tests,
+  snapshot collector, measured table and failure modes in
+  docs/deep-assembly-2026-12-29.md, Deep fan-out drafts in fanout/.
+  Measured: 27 of 29 at v1.0 or higher, 26 of 29 clean for public
+  claim, 6 of 6 layers covered, 5 of 6 fully clean. No live chain
+  demo is claimed. CI now runs the assembly tests and re-runs the
+  checker against the committed snapshot.
+
 ### Changed
 - 2026-11-08: Restructured to the portfolio standard v2. README is the
   abstract (question, headline, field, verdict, reproduce, lifecycle,
