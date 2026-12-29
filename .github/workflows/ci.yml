@@ -28,8 +28,10 @@ jobs:
         run: |
           python tests/test_learn_capstone.py
           python tests/test_build_capstone.py
+          python tests/test_assembly_check.py
       - name: Results regenerate from the evidence
         run: |
           python src/run_learn.py
           python src/run_build.py
+          python src/assembly_check.py
           git diff --exit-code results/

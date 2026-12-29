@@ -1,0 +1,134 @@
+{
+  "at_v1_or_higher": 27,
+  "blocked_for_public_claim": [
+    "P19"
+  ],
+  "by_id_latest": {
+    "P01": "v1.1.0",
+    "P02": "v1.0",
+    "P03": "v1.0",
+    "P04": "v1.0",
+    "P05": "v1.0",
+    "P06": "v1.1.0",
+    "P07": "v1.0",
+    "P08": "v1.0",
+    "P09": "v1.1",
+    "P10": "v1.1.0",
+    "P11": "v1.0",
+    "P12": "v1.0",
+    "P13": "v1.0",
+    "P14": "v1.0",
+    "P15": "v1.1.0",
+    "P16": "v1.0",
+    "P17": "v1.0",
+    "P18": "v1.0",
+    "P19": "v1.1.0",
+    "P20": "v1.0",
+    "P21": "v1.0",
+    "P22": "v1.0",
+    "P23": "v0.1",
+    "P24": "v1.0",
+    "P25": "v0.5",
+    "P26": "v1.0",
+    "P27": "v1.0",
+    "P28": "v1.0",
+    "P29": "v1.0"
+  },
+  "chain_layers": {
+    "model": {
+      "clean_v1_or_higher": [
+        "P01"
+      ],
+      "covered": true,
+      "fully_clean": true,
+      "not_clean": [],
+      "projects": [
+        "P01"
+      ]
+    },
+    "network": {
+      "clean_v1_or_higher": [
+        "P20"
+      ],
+      "covered": true,
+      "fully_clean": false,
+      "not_clean": [
+        "P23"
+      ],
+      "projects": [
+        "P23",
+        "P20"
+      ]
+    },
+    "scoring": {
+      "clean_v1_or_higher": [
+        "P06"
+      ],
+      "covered": true,
+      "fully_clean": true,
+      "not_clean": [],
+      "projects": [
+        "P06"
+      ]
+    },
+    "security": {
+      "clean_v1_or_higher": [
+        "P24",
+        "P13"
+      ],
+      "covered": true,
+      "fully_clean": true,
+      "not_clean": [],
+      "projects": [
+        "P24",
+        "P13"
+      ]
+    },
+    "serving": {
+      "clean_v1_or_higher": [
+        "P03"
+      ],
+      "covered": true,
+      "fully_clean": true,
+      "not_clean": [],
+      "projects": [
+        "P03"
+      ]
+    },
+    "watching": {
+      "clean_v1_or_higher": [
+        "P12"
+      ],
+      "covered": true,
+      "fully_clean": true,
+      "not_clean": [],
+      "projects": [
+        "P12"
+      ]
+    }
+  },
+  "clean_v1_or_higher": 26,
+  "deep_closed": false,
+  "deep_not_closed_reasons": [
+    "P23 below v1.0 (slipped, fresh R610 capture pending)",
+    "P25 below v1.0 in this snapshot (taken before the v1.0 release of this repo)",
+    "P19 fanout blocked on provenance ruling, Deep result not quotable",
+    "no live end to end chain demo recorded yet"
+  ],
+  "exceptions_below_v1": [
+    {
+      "id": "P23",
+      "latest_release": "v0.1",
+      "repo": "server-and-networking-lab"
+    },
+    {
+      "id": "P25",
+      "latest_release": "v0.5",
+      "repo": "fleet-capstone"
+    }
+  ],
+  "layers_covered": 6,
+  "layers_fully_clean": 5,
+  "snapshot_collected": "2026-12-29",
+  "total_projects": 29
+}

@@ -77,3 +77,42 @@ CI in the pack has no Deep step: Deep is not built yet.
 | PyPI publishing | Held: needs a PyPI token, a new credential. Jesun's tap only. Not set up. |
 | Social channels (LinkedIn, X, Facebook, Instagram, Threads) | Held: no posts made. The loop never posts to social; Threads waits for Jesun's tap per post under the standing gates. |
 
+
+## Fan-out set for the Deep assembly (2026-12-29)
+
+Written fan-out for the December compressed Deep, measured on the
+2026-12-29 snapshot: 27 of 29 at v1.0 or higher, 26 of 29 clean for
+public claim, exceptions named, no live demo claimed, no P19 Deep
+result quoted. Drafts: fanout/deep-blog-post.md,
+fanout/deep-tutorial.md, fanout/deep-website-page.md,
+fanout/deep-linkedin-post.md, fanout/deep-release-notes.md. Pieces
+were scored against the internal publicity rubric before release;
+scores are kept outside the public repo. The loop prepares drafts
+and never posts to social.
+
+| Channel | Outcome on 2026-12-29 |
+| --- | --- |
+| GitHub releases | Held until the Deep assembly merge passes CI and CodeQL, then v1.0 is cut with fanout/deep-release-notes.md as its notes. |
+| GitHub Pages | Live dashboard unchanged by this set; the Deep numbers live in docs/deep-assembly-2026-12-29.md until a dashboard refresh. |
+| Portfolio index | Held: index refresh is a coordinator step after the v1.0 release. |
+| Website page | Draft in fanout/deep-website-page.md. Held: not published to jesunahmadushno.com. |
+| Blog | Draft in fanout/deep-blog-post.md. Held: not posted. |
+| Tutorial | In repo: fanout/deep-tutorial.md. Commands verified locally 2026-12-29 (assembly check, 6 unit tests). |
+| LinkedIn post | Draft in fanout/deep-linkedin-post.md, marked DRAFT NOT POSTED. Held: not posted, loop never posts. |
+| X | Held: no X copy shipped in this set. Posting is outside the loop. |
+| Facebook | Held: not posted, loop never posts. Keyword call to action rule applies if Jesun posts it. |
+| Instagram | Held: not posted, loop never posts. Link in bio rule applies if Jesun posts it. |
+| Threads | Held: awaiting Jesun's tap per post, hash-locked on exact text and media. |
+| Video | Held: engine queue, flagship video production is outside this cycle. |
+| Book chapter | Held: chapter draft follows the finished project set. |
+| Paper candidate | Held: submission is Jesun's tap. Nothing submitted. |
+
+Jev gate for the Deep set (2026-12-29): claim_check on the headline
+claim, model jev-1.13.0, question id supported, noul 0.71, route
+REVIEW (clear at 0.85 or above, block at 0.10 or below, review
+between), input tokens 1030, output tokens 20. Arithmetic was
+pre-computed in the spec evidence (27 plus 2 is 29; 27 minus 1
+blocked is 26). No claim was blocked. Mitigation: the full
+per-project snapshot and the measured table sit beside the claim in
+experiments/snapshot-2026-12-29.json and
+docs/deep-assembly-2026-12-29.md, and CI recomputes the result.
