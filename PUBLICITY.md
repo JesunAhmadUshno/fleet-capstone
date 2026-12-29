@@ -92,7 +92,7 @@ and never posts to social.
 
 | Channel | Outcome on 2026-12-29 |
 | --- | --- |
-| GitHub releases | Held until the Deep assembly merge passes CI and CodeQL, then v1.0 is cut with fanout/deep-release-notes.md as its notes. |
+| GitHub releases | Live: v1.0 https://github.com/JesunAhmadUshno/fleet-capstone/releases/tag/v1.0 cut 2026-12-29 after PR 27 merged with CI and CodeQL green, tarball asset attached by the release workflow. |
 | GitHub Pages | Live dashboard unchanged by this set; the Deep numbers live in docs/deep-assembly-2026-12-29.md until a dashboard refresh. |
 | Portfolio index | Held: index refresh is a coordinator step after the v1.0 release. |
 | Website page | Draft in fanout/deep-website-page.md. Held: not published to jesunahmadushno.com. |
